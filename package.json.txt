@@ -1,0 +1,16 @@
+{
+  "name": "roblox-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for tracking Roblox game stats",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
